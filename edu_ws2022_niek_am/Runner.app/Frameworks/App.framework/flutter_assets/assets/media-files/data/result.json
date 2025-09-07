@@ -1,0 +1,448 @@
+[
+    {
+        "country": "Korea",
+        "flag": "https://flagcdn.com/w320/kr.png",
+        "categories": {
+            "gold": [
+                {
+                    "name": "Participant G1",
+                    "avatar": "avatars/korea_g1.png",
+                    "skill_name": "Skill G1"
+                },
+                {
+                    "name": "Participant G2",
+                    "avatar": "avatars/korea_g2.png",
+                    "skill_name": "Skill G2"
+                },
+                {
+                    "name": "Participant G3",
+                    "avatar": "avatars/korea_g3.png",
+                    "skill_name": "Skill G3"
+                },
+                {
+                    "name": "Participant G4",
+                    "avatar": "avatars/korea_g4.png",
+                    "skill_name": "Skill G4"
+                },
+                {
+                    "name": "Participant G5",
+                    "avatar": "avatars/korea_g5.png",
+                    "skill_name": "Skill G5"
+                },
+                {
+                    "name": "Participant G6",
+                    "avatar": "avatars/korea_g6.png",
+                    "skill_name": "Skill G6"
+                },
+                {
+                    "name": "Participant G7",
+                    "avatar": "avatars/korea_g7.png",
+                    "skill_name": "Skill G7"
+                }
+            ],
+            "silver": [
+                {
+                    "name": "Participant S1",
+                    "avatar": "avatars/korea_s1.png",
+                    "skill_name": "Skill S1"
+                },
+                {
+                    "name": "Participant S2",
+                    "avatar": "avatars/korea_s2.png",
+                    "skill_name": "Skill S2"
+                },
+                {
+                    "name": "Participant S3",
+                    "avatar": "avatars/korea_s3.png",
+                    "skill_name": "Skill S3"
+                },
+                {
+                    "name": "Participant S4",
+                    "avatar": "avatars/korea_s4.png",
+                    "skill_name": "Skill S4"
+                },
+                {
+                    "name": "Participant S5",
+                    "avatar": "avatars/korea_s5.png",
+                    "skill_name": "Skill S5"
+                },
+                {
+                    "name": "Participant S6",
+                    "avatar": "avatars/korea_s6.png",
+                    "skill_name": "Skill S6"
+                }
+            ],
+            "bronze": [
+                {
+                    "name": "Participant B1",
+                    "avatar": "avatars/korea_b1.png",
+                    "skill_name": "Skill B1"
+                },
+                {
+                    "name": "Participant B2",
+                    "avatar": "avatars/korea_b2.png",
+                    "skill_name": "Skill B2"
+                }
+            ],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Chinese Taipei",
+        "flag": "https://flagcdn.com/w320/tw.png",
+        "categories": {
+            "gold": [
+                {
+                    "name": "Participant G1",
+                    "avatar": "avatars/chinese_taipei_g1.png",
+                    "skill_name": "Skill G1"
+                },
+                {
+                    "name": "Participant G2",
+                    "avatar": "avatars/chinese_taipei_g2.png",
+                    "skill_name": "Skill G2"
+                },
+                {
+                    "name": "Participant G3",
+                    "avatar": "avatars/chinese_taipei_g3.png",
+                    "skill_name": "Skill G3"
+                },
+                {
+                    "name": "Participant G4",
+                    "avatar": "avatars/chinese_taipei_g4.png",
+                    "skill_name": "Skill G4"
+                },
+                {
+                    "name": "Participant G5",
+                    "avatar": "avatars/chinese_taipei_g5.png",
+                    "skill_name": "Skill G5"
+                }
+            ],
+            "silver": [
+                {
+                    "name": "Participant S1",
+                    "avatar": "avatars/chinese_taipei_s1.png",
+                    "skill_name": "Skill S1"
+                },
+                {
+                    "name": "Participant S2",
+                    "avatar": "avatars/chinese_taipei_s2.png",
+                    "skill_name": "Skill S2"
+                },
+                {
+                    "name": "Participant S3",
+                    "avatar": "avatars/chinese_taipei_s3.png",
+                    "skill_name": "Skill S3"
+                },
+                {
+                    "name": "Participant S4",
+                    "avatar": "avatars/chinese_taipei_s4.png",
+                    "skill_name": "Skill S4"
+                },
+                {
+                    "name": "Participant S5",
+                    "avatar": "avatars/chinese_taipei_s5.png",
+                    "skill_name": "Skill S5"
+                }
+            ],
+            "bronze": [
+                {
+                    "name": "Participant B1",
+                    "avatar": "avatars/chinese_taipei_b1.png",
+                    "skill_name": "Skill B1"
+                },
+                {
+                    "name": "Participant B2",
+                    "avatar": "avatars/chinese_taipei_b2.png",
+                    "skill_name": "Skill B2"
+                },
+                {
+                    "name": "Participant B3",
+                    "avatar": "avatars/chinese_taipei_b3.png",
+                    "skill_name": "Skill B3"
+                },
+                {
+                    "name": "Participant B4",
+                    "avatar": "avatars/chinese_taipei_b4.png",
+                    "skill_name": "Skill B4"
+                },
+                {
+                    "name": "Participant B5",
+                    "avatar": "avatars/chinese_taipei_b5.png",
+                    "skill_name": "Skill B5"
+                }
+            ],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Brazil",
+        "flag": "https://flagcdn.com/w320/br.png",
+        "categories": {
+            "gold": [
+                {
+                    "name": "Participant G1",
+                    "avatar": "avatars/brazil_g1.png",
+                    "skill_name": "Skill G1"
+                },
+                {
+                    "name": "Participant G2",
+                    "avatar": "avatars/brazil_g2.png",
+                    "skill_name": "Skill G2"
+                }
+            ],
+            "silver": [
+                {
+                    "name": "Participant S1",
+                    "avatar": "avatars/brazil_s1.png",
+                    "skill_name": "Skill S1"
+                },
+                {
+                    "name": "Participant S2",
+                    "avatar": "avatars/brazil_s2.png",
+                    "skill_name": "Skill S2"
+                },
+                {
+                    "name": "Participant S3",
+                    "avatar": "avatars/brazil_s3.png",
+                    "skill_name": "Skill S3"
+                },
+                {
+                    "name": "Participant S4",
+                    "avatar": "avatars/brazil_s4.png",
+                    "skill_name": "Skill S4"
+                },
+                {
+                    "name": "Participant S5",
+                    "avatar": "avatars/brazil_s5.png",
+                    "skill_name": "Skill S5"
+                }
+            ],
+            "bronze": [
+                {
+                    "name": "Participant B1",
+                    "avatar": "avatars/brazil_b1.png",
+                    "skill_name": "Skill B1"
+                },
+                {
+                    "name": "Participant B2",
+                    "avatar": "avatars/brazil_b2.png",
+                    "skill_name": "Skill B2"
+                },
+                {
+                    "name": "Participant B3",
+                    "avatar": "avatars/brazil_b3.png",
+                    "skill_name": "Skill B3"
+                },
+                {
+                    "name": "Participant B4",
+                    "avatar": "avatars/brazil_b4.png",
+                    "skill_name": "Skill B4"
+                },
+                {
+                    "name": "Participant B5",
+                    "avatar": "avatars/brazil_b5.png",
+                    "skill_name": "Skill B5"
+                },
+                {
+                    "name": "Participant B6",
+                    "avatar": "avatars/brazil_b6.png",
+                    "skill_name": "Skill B6"
+                }
+            ],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Switzerland",
+        "flag": "https://flagcdn.com/w320/ch.png",
+        "categories": {
+            "gold": [
+                {
+                    "name": "Participant G1",
+                    "avatar": "avatars/switzerland_g1.png",
+                    "skill_name": "Skill G1"
+                },
+                {
+                    "name": "Participant G2",
+                    "avatar": "avatars/switzerland_g2.png",
+                    "skill_name": "Skill G2"
+                },
+                {
+                    "name": "Participant G3",
+                    "avatar": "avatars/switzerland_g3.png",
+                    "skill_name": "Skill G3"
+                },
+                {
+                    "name": "Participant G4",
+                    "avatar": "avatars/switzerland_g4.png",
+                    "skill_name": "Skill G4"
+                },
+                {
+                    "name": "Participant G5",
+                    "avatar": "avatars/switzerland_g5.png",
+                    "skill_name": "Skill G5"
+                }
+            ],
+            "silver": [
+                {
+                    "name": "Participant S1",
+                    "avatar": "avatars/switzerland_s1.png",
+                    "skill_name": "Skill S1"
+                },
+                {
+                    "name": "Participant S2",
+                    "avatar": "avatars/switzerland_s2.png",
+                    "skill_name": "Skill S2"
+                },
+                {
+                    "name": "Participant S3",
+                    "avatar": "avatars/switzerland_s3.png",
+                    "skill_name": "Skill S3"
+                },
+                {
+                    "name": "Participant S4",
+                    "avatar": "avatars/switzerland_s4.png",
+                    "skill_name": "Skill S4"
+                },
+                {
+                    "name": "Participant S5",
+                    "avatar": "avatars/switzerland_s5.png",
+                    "skill_name": "Skill S5"
+                }
+            ],
+            "bronze": [
+                {
+                    "name": "Participant B1",
+                    "avatar": "avatars/switzerland_b1.png",
+                    "skill_name": "Skill B1"
+                },
+                {
+                    "name": "Participant B2",
+                    "avatar": "avatars/switzerland_b2.png",
+                    "skill_name": "Skill B2"
+                },
+                {
+                    "name": "Participant B3",
+                    "avatar": "avatars/switzerland_b3.png",
+                    "skill_name": "Skill B3"
+                },
+                {
+                    "name": "Participant B4",
+                    "avatar": "avatars/switzerland_b4.png",
+                    "skill_name": "Skill B4"
+                },
+                {
+                    "name": "Participant B5",
+                    "avatar": "avatars/switzerland_b5.png",
+                    "skill_name": "Skill B5"
+                },
+                {
+                    "name": "Participant B6",
+                    "avatar": "avatars/switzerland_b6.png",
+                    "skill_name": "Skill B6"
+                }
+            ],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Thailand",
+        "flag": "https://flagcdn.com/w320/th.png",
+        "categories": {
+            "gold": [],
+            "silver": [],
+            "bronze": [
+                {
+                    "name": "Participant B1",
+                    "avatar": "avatars/thailand_b1.png",
+                    "skill_name": "Skill B1"
+                },
+                {
+                    "name": "Participant B2",
+                    "avatar": "avatars/thailand_b2.png",
+                    "skill_name": "Skill B2"
+                }
+            ],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Hungary",
+        "flag": "https://flagcdn.com/w320/hu.png",
+        "categories": {
+            "gold": [
+                {
+                    "name": "Participant G1",
+                    "avatar": "avatars/hungary_g1.png",
+                    "skill_name": "Skill G1"
+                }
+            ],
+            "silver": [],
+            "bronze": [],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Sweden",
+        "flag": "https://flagcdn.com/w320/se.png",
+        "categories": {
+            "gold": [],
+            "silver": [
+                {
+                    "name": "Participant S1",
+                    "avatar": "avatars/sweden_s1.png",
+                    "skill_name": "Skill S1"
+                }
+            ],
+            "bronze": [
+                {
+                    "name": "Participant B1",
+                    "avatar": "avatars/sweden_b1.png",
+                    "skill_name": "Skill B1"
+                },
+                {
+                    "name": "Participant B2",
+                    "avatar": "avatars/sweden_b2.png",
+                    "skill_name": "Skill B2"
+                },
+                {
+                    "name": "Participant B3",
+                    "avatar": "avatars/sweden_b3.png",
+                    "skill_name": "Skill B3"
+                }
+            ],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Hong Kong, China",
+        "flag": "https://flagcdn.com/w320/hk.png",
+        "categories": {
+            "gold": [],
+            "silver": [],
+            "bronze": [],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Macao, China",
+        "flag": "https://flagcdn.com/w320/mo.png",
+        "categories": {
+            "gold": [],
+            "silver": [],
+            "bronze": [],
+            "excellence": []
+        }
+    },
+    {
+        "country": "Netherlands",
+        "flag": "https://flagcdn.com/w320/nl.png",
+        "categories": {
+            "gold": [],
+            "silver": [],
+            "bronze": [],
+            "excellence": []
+        }
+    }
+]
